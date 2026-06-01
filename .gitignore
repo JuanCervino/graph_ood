@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyG / TUDataset downloads
+data/*/raw/
+data/*/processed/
+*.zip
+
+# Generated outputs
+output/*.csv
+
+# Local env files
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
